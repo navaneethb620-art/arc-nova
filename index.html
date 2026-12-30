@@ -81,11 +81,8 @@ button {font:inherit}
   justify-content:space-between;
 }
 
-.brand {
-  font:800 1.25rem Manrope,sans-serif;
-  letter-spacing:.12em;
-}
-
+.brand {display:inline-flex;align-items:center;flex:0 0 auto}
+.brand img {display:block;width:190px;max-width:34vw;height:48px;object-fit:contain;object-position:left center}
 .brand span {color:var(--gold)}
 
 .navlinks {
@@ -479,6 +476,7 @@ button {font:inherit}
 }
 
 @media(max-width:580px) {
+  .brand img {width:155px;height:42px;max-width:42vw}
   .container {width:min(100% - 30px,1160px)}
   .section {padding:72px 0}
   .hero {padding:62px 0}
@@ -515,7 +513,7 @@ button {font:inherit}
 .vr-experience {
   background-color:#0b1921;
   background-image:
-    linear-gradient(90deg,rgba(8,20,28,.98) 0%,rgba(8,20,28,.91) 43%,rgba(8,20,28,.42) 100%),
+    linear-gradient(90deg,rgba(8,20,28,.84) 0%,rgba(8,20,28,.72) 43%,rgba(8,20,28,.28) 100%),
     url("assets/a_detailed_cinematic_photorealistic_scene_of_a_mo.png");
   background-position:center center;
   background-size:cover;
@@ -549,9 +547,9 @@ button {font:inherit}
   .vr-experience {padding:44px 0}
   .vr-experience {
     background-image:
-      linear-gradient(180deg,rgba(8,20,28,.82) 0%,rgba(8,20,28,.76) 58%,rgba(8,20,28,.88) 100%),
+      linear-gradient(180deg,rgba(8,20,28,.68) 0%,rgba(8,20,28,.60) 58%,rgba(8,20,28,.76) 100%),
       url("assets/a_detailed_cinematic_photorealistic_scene_of_a_mo.png");
-    background-position:62% center;
+    background-position:68% center;
     background-size:cover;
     background-repeat:no-repeat;
   }
@@ -565,7 +563,7 @@ button {font:inherit}
 
 <header class="nav">
   <div class="container nav-inner">
-    <a class="brand" href="#home">ARC<span>–</span>NOVA</a>
+    <a class="brand" href="#home" aria-label="ARC-NOVA home"><img src="assets/logo.jpeg" alt="ARC-NOVA logo"></a>
 
     <nav class="navlinks" aria-label="Main navigation">
       <a href="#about">About</a>
